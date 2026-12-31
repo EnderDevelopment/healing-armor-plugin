@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "healarmour",
+  "version": "1.0.0",
+  "name": "Heal Armour",
+  "description": "Adds a /healarmour command that fully heals the player and repairs all worn armour.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.healarmour.HealArmourMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
